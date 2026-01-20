@@ -1,0 +1,17 @@
+{% extends "spotify_app/base.html" %}
+
+{% block content %}
+<h2 class="mb-4">{{ title }}</h2>
+
+<form method="post" class="card card-body shadow">
+    {% csrf_token %}
+    {{ form.as_p }}
+
+    <button type="submit" class="btn btn-success">
+        Сохранить
+    </button>
+    <a href="{% url 'index' %}" class="btn btn-secondary ms-2">
+        Отмена
+    </a>
+</form>
+{% endblock %}
