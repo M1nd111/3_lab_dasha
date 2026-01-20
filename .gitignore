@@ -1,0 +1,88 @@
+# Python / Django
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyc
+*.pyo
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.mypy_cache/
+dmypy.json
+.pytype/
+*.egg-info/
+dist/
+build/
+*.egg
+*.eggs/
+pip-log.txt
+pip-delete-this-directory.txt
+*.mo
+*.pot
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+
+# Virtual environments
+venv/
+.env
+.env.*
+.venv
+pipenv/
+
+# IDE / Editors
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# OneDrive / Windows sync
+*.one
+*.onepkg
+OneDrive/
+* - Конфликт*
+* - Conflict*
+*.tmp
+*.bak
+*.old
+
+# Docker
+docker-compose.override.yml
+docker-compose.prod.yml
+*.dockerignore
+
+# PostgreSQL / Docker volumes (если не хочешь коммитить данные)
+postgres_data/
+pgadmin_data/
+
+# Logs and temp
+logs/
+*.log.*
+temp/
+tmp/
+
+# Miscellaneous
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Не коммитить секретные ключи и пароли
+SECRET_KEY=*
+DATABASE_URL=*
+POSTGRES_PASSWORD=*
